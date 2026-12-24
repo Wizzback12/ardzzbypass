@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071713">
+  <title>MINT LINK — Link Cleaner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient a1"></div><div class="ambient a2"></div>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-icon">↗</span><span>MINT<span class="accent">LINK</span><small>SMART LINK CLEANER</small></span></a>
+      <span class="status"><i></i> READY</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span></span> SIMPLE • FAST • CLEAN</div>
+      <h1>Make your links<br><em>clean & simple.</em></h1>
+      <p class="sub">Rapikan URL, hapus parameter pelacakan umum, dan periksa alamat tujuan sebelum membukanya.</p>
+    </section>
+
+    <section class="panel">
+      <label for="urlInput">MASUKKAN LINK</label>
+      <div class="input-wrap">
+        <span class="link-icon">⌁</span>
+        <input id="urlInput" type="text" placeholder="https://example.com/your-link" autocomplete="url" spellcheck="false">
+        <button id="pasteBtn" class="paste">TEMPEL</button>
+      </div>
+      <div class="hint">Gunakan URL lengkap yang diawali https:// atau http://</div>
+      <button id="cleanBtn" class="primary"><span>✦</span> BERSIHKAN LINK <b>→</b></button>
+      <div id="message" class="message" role="status"></div>
+    </section>
+
+    <section id="resultCard" class="result-card hidden">
+      <div class="result-head"><span>HASIL LINK</span><span class="clean-tag">● CLEANED</span></div>
+      <div id="resultUrl" class="result-url"></div>
+      <div class="result-actions">
+        <button id="copyBtn" class="secondary">▣ SALIN LINK</button>
+        <button id="openBtn" class="primary small">BUKA LINK ↗</button>
+      </div>
+      <p class="safe-note">Periksa domain tujuan sebelum membuka. Link cleaner tidak menjamin sebuah situs aman.</p>
+    </section>
+
+    <section class="info-grid">
+      <article class="info"><div class="info-icon">⌁</div><h3>URL Cleaner</h3><p>Menghapus parameter tracking umum seperti utm_source dan fbclid.</p></article>
+      <article class="info"><div class="info-icon">◈</div><h3>Link Preview</h3><p>Menampilkan alamat hasil agar kamu bisa memeriksanya lebih dulu.</p></article>
+      <article class="info"><div class="info-icon">↗</div><h3>Easy Access</h3><p>Salin atau buka link setelah kamu memastikan alamatnya benar.</p></article>
+    </section>
+
+    <footer>© 2026 MINTLINK <span>BUILT FOR A CLEANER WEB</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
